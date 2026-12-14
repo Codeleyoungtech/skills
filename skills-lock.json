@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "devils-advocate": {
+      "source": "Codeleyoungtech/skills",
+      "sourceType": "github",
+      "skillPath": "devils-advocate/SKILL.md",
+      "computedHash": "759dcd7511a9714afe412e097cb6e6d9c99b7163a9ab66f5dde4c7ad9b81bc3a"
+    },
+    "empty-states-ux": {
+      "source": "Codeleyoungtech/skills",
+      "sourceType": "github",
+      "skillPath": "empty-states-ux/SKILL.md",
+      "computedHash": "28e1e4a94bf192718d78c7d0e41a671519ef741e8b97187b4f8f444eeffa1809"
+    }
+  }
+}
